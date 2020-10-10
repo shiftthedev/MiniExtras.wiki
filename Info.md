@@ -1,5 +1,6 @@
 # Welcome to the MiniExtras wiki!
 Here you can find all the recipes and info about the mod.
+All features can be enabled/disabled in the config file.
 
 ### Better Stairs
 This feature replaces all vanilla stairs recipes increasing their output.  
@@ -116,7 +117,7 @@ Dragon Egg added to Ender Dragon loot table.
 
 ### Creeper Defuser
 Custom enchantment that disables creeper ignite for a small period of time.  
-Can only be apply to weapons.
+Can only be apply to weapons.  
 ![](https://github.com/iamshift/MiniExtras/blob/main/creeper_defuser.jpg)  
 
 ### Silk Spawner
