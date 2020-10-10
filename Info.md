@@ -24,3 +24,9 @@ This feature replaces vanilla brick block recipe increasing their output.
 !ONLY CRAFTING RECIPES!  
 
 ![](https://github.com/iamshift/MiniExtras/blob/main/brick.jpg)  
+
+### Better Coloring
+This recipes allows you use any block of the same type while changing their color.  
+!ONLY CRAFTING RECIPES!  
+
+![](https://github.com/iamshift/MiniExtras/blob/main/better_coloring.gif)  
