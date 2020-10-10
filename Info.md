@@ -30,3 +30,19 @@ This recipes allows you use any block of the same type while changing their colo
 !ONLY CRAFTING RECIPES!  
 
 ![](https://github.com/iamshift/MiniExtras/blob/main/better_coloring.gif)  
+
+### Sand Conversion
+This recipes allows you to change between sand and red sand blocks and their derivatives.  
+!ONLY CRAFTING RECIPES!  
+
+![](https://github.com/iamshift/MiniExtras/blob/main/sand_from_red.jpg) ![](https://github.com/iamshift/MiniExtras/blob/main/red_sand_from_sand.jpg)  
+![](https://github.com/iamshift/MiniExtras/blob/main/sandstone_from_red.jpg) ![](https://github.com/iamshift/MiniExtras/blob/main/red_sandstone_from_sand.jpg)  
+![](https://github.com/iamshift/MiniExtras/blob/main/chiseled_sand_from_red.jpg) ![](https://github.com/iamshift/MiniExtras/blob/main/chiseled_red_sand_from_sand.jpg)  
+![](https://github.com/iamshift/MiniExtras/blob/main/cut_sand_from_red.jpg) ![](https://github.com/iamshift/MiniExtras/blob/main/cut_red_sand_from_sand.jpg)  
+![](https://github.com/iamshift/MiniExtras/blob/main/smooth_sand_from_red.jpg) ![](https://github.com/iamshift/MiniExtras/blob/main/smooth_red_sand_from_sand.jpg)  
+
+### Easy Coral
+This recipes allows you to cracft coral blocks from corals and coral fans.  
+!ONLY CRAFTING RECIPES!  
+
+![](https://github.com/iamshift/MiniExtras/blob/main/coral_blocks.gif)  
