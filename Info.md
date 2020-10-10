@@ -27,13 +27,11 @@ This feature replaces vanilla brick block recipe increasing their output.
 
 ### Better Coloring
 This recipes allows you use any block of the same type while changing their color.  
-!ONLY CRAFTING RECIPES!  
 
 ![](https://github.com/iamshift/MiniExtras/blob/main/better_coloring.gif)  
 
 ### Sand Conversion
 This recipes allows you to change between sand and red sand blocks and their derivatives.  
-!ONLY CRAFTING RECIPES!  
 
 ![](https://github.com/iamshift/MiniExtras/blob/main/sand_from_red.jpg) ![](https://github.com/iamshift/MiniExtras/blob/main/red_sand_from_sand.jpg)  
 ![](https://github.com/iamshift/MiniExtras/blob/main/sandstone_from_red.jpg) ![](https://github.com/iamshift/MiniExtras/blob/main/red_sandstone_from_sand.jpg)  
@@ -43,54 +41,117 @@ This recipes allows you to change between sand and red sand blocks and their der
 
 ### Easy Coral
 This recipes allows you to craft coral blocks from corals and coral fans.  
-!ONLY CRAFTING RECIPES!  
 
 ![](https://github.com/iamshift/MiniExtras/blob/main/coral_blocks.gif)  
 
 ### Alternative Dispenser
 This recipes allows you to craft dispenser from a dropper.  
-!ONLY CRAFTING RECIPES!  
 
 ![](https://github.com/iamshift/MiniExtras/blob/main/dispenser.gif)  
 
 ### Gravel From Flint
 This recipe allows you to craft gravel from flint.  
-!ONLY CRAFTING RECIPES!  
 
 ![](https://github.com/iamshift/MiniExtras/blob/main/gravel_from_flint.jpg)  
 
 ### Easy Ice
 This recipes allows you to convert ice down.  
-!ONLY CRAFTING RECIPES!  
 
 ![](https://github.com/iamshift/MiniExtras/blob/main/packed_ice_from_blue.jpg) ![](https://github.com/iamshift/MiniExtras/blob/main/ice_from_packed.jpg)  
 
 ### Leather From Rotten Flesh
 This recipe allows you to smelt rotten flesh into leather.  
-!ONLY CRAFTING RECIPES!  
 
 ![](https://github.com/iamshift/MiniExtras/blob/main/leather_from_rotten.jpg)  
 
 ### Name Tag
 This recipe allows you to craft name tags.  
-!ONLY CRAFTING RECIPES!  
 
 ![](https://github.com/iamshift/MiniExtras/blob/main/name_tag.jpg)  
 
 ### Nether Wart From Block
 This recipe allows you to convert a nether wart block into nether wart.  
-!ONLY CRAFTING RECIPES!  
 
 ![](https://github.com/iamshift/MiniExtras/blob/main/nether_wart_from_block.jpg)  
 
 ### Notch Apple
 This recipe allows you to craft enchanted apples.  
-!ONLY CRAFTING RECIPES!  
 
 ![](https://github.com/iamshift/MiniExtras/blob/main/notch_apple.jpg)  
 
 ### String From Wool
 This recipes allows you to convert any color of vanilla wool into string.  
-!ONLY CRAFTING RECIPES!  
 
 ![](https://github.com/iamshift/MiniExtras/blob/main/string_from_wool.jpg)  
+
+### Blaze Drops Quartz
+Quartz added to Blaze loot table.  
+
+### Drowned Drops Clay
+Clay added to Drowned loot table.  
+
+### Guardian drops Lapis
+Lapis added to Guardian loot table.  
+
+### Husk Drops Sand
+Sand added to Husk loot table.  
+
+### Shulker Drops Extra Shell
+Extra Shell added to Shulker loot table.  
+
+### Tropical Fish Drops Coral
+Coral added to Tropical Fish loot table.  
+
+### Wither Skeleton Drops Soul Sand
+Soul Sand added to Wither Skeleton loot table.  
+
+### Zombie Drops Gravel
+Gravel added to Zombie loot table.  
+
+### Ender Dragon Drops Diamonds
+Diamonds added to Ender Dragon loot table.  
+
+### Ender Dragon Drops Dragon Egg
+Dragon Egg added to Ender Dragon loot table.  
+
+### Creeper Defuser
+Custom enchantment that disables creeper ignite for a small period of time.  
+Can only be apply to weapons.
+![](https://github.com/iamshift/MiniExtras/blob/main/creeper_defuser.jpg)  
+
+### Silk Spawner
+Mob Spawners drop if mined with a pickaxe that have silk toutch.  
+No experience will be dropped in this case.
+
+### Item Name Coloring
+You can color items with a dye on an anvil.  
+![](https://github.com/iamshift/MiniExtras/blob/main/item_name_coloring.jpg)  
+
+### Chain Top Model
+Adds an end to the face of a chain block connected to a full block.  
+![](https://github.com/iamshift/MiniExtras/blob/main/chain_top.jpg)  
+
+### Ender Dragon Always Drops Max Experience
+Every Ender Dragon battle is like the first. 
+
+### Potions Fix
+Allows you to keep potions effects when travelling from The End.  
+
+### Prevent Bat Spawn
+Disables all Bat spawns.  
+
+### Water To Ice
+Converts water sources into ice when in contact with a blue ice block.  
+![](https://github.com/iamshift/MiniExtras/blob/main/water_to_ice.gif)  
+
+### Wall Lanterns
+Adds the ability to place lanterns on walls.  
+![](https://github.com/iamshift/MiniExtras/blob/main/wall_lantern.jpg)  
+
+### Friendship Orb
+Right-click on a mob to turn them friendly to you.  
+![](https://github.com/iamshift/MiniExtras/blob/main/friendship_orb.jpg)  
+
+### Spawner Upgrade
+Right-click on a mob spawner to remove the need of a player nearby.  
+![](https://github.com/iamshift/MiniExtras/blob/main/spawner_upgrade.jpg)  
