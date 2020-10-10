@@ -5,4 +5,22 @@ Here you can find all the recipes and info about the mod.
 This feature replaces all vanilla stairs recipes increasing their output.  
 !ONLY CRAFTING RECIPES!  
 
-![](https://github.com/iamshift/MiniExtras/blob/main/better_stairs.jpg)
+![](https://github.com/iamshift/MiniExtras/blob/main/better_stairs.jpg)  
+
+### Better Trapdoors
+This feature replaces all vanilla trapdoors recipes increasing their output.  
+!ONLY CRAFTING RECIPES!  
+
+![](https://github.com/iamshift/MiniExtras/blob/main/better_trapdoor.jpg)  
+
+### Better Bricks
+This feature replaces vanilla brick block recipe increasing their output.  
+!ONLY CRAFTING RECIPES!  
+
+![](https://github.com/iamshift/MiniExtras/blob/main/better_bark.jpg)  
+
+### Better Bark
+This feature replaces all vanilla bark recipes increasing their output.  
+!ONLY CRAFTING RECIPES!  
+
+![](https://github.com/iamshift/MiniExtras/blob/main/brick.jpg)  
