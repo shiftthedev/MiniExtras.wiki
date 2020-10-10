@@ -1,5 +1,5 @@
 # Welcome to the MiniExtras wiki!
-Here you can find all the recipes and info about the mod.
+Here you can find all the recipes and info about the mod.  
 All features can be enabled/disabled in the config file.
 
 ### Better Stairs
