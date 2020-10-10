@@ -31,7 +31,7 @@ This recipes allows you use any block of the same type while changing their colo
 ![](https://github.com/iamshift/MiniExtras/blob/main/better_coloring.gif)  
 
 ### Sand Conversion
-This recipes allows you to change between sand and red sand blocks and their derivatives.  
+This recipes allows you to convert between sand and red sand blocks and their derivatives.  
 
 ![](https://github.com/iamshift/MiniExtras/blob/main/sand_from_red.jpg) ![](https://github.com/iamshift/MiniExtras/blob/main/red_sand_from_sand.jpg)  
 ![](https://github.com/iamshift/MiniExtras/blob/main/sandstone_from_red.jpg) ![](https://github.com/iamshift/MiniExtras/blob/main/red_sandstone_from_sand.jpg)  
