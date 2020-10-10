@@ -11,13 +11,13 @@ This feature replaces all vanilla stairs recipes increasing their output.
 This feature replaces all vanilla trapdoors recipes increasing their output.  
 !ONLY CRAFTING RECIPES!  
 
-![](https://github.com/iamshift/MiniExtras/blob/main/better_trapdoor.jpg) ![](https://github.com/iamshift/MiniExtras/blob/main/better_striped_bark.jpg)  
+![](https://github.com/iamshift/MiniExtras/blob/main/better_trapdoor.jpg)  
 
 ### Better Barks
 This feature replaces all vanilla bark recipes increasing their output.  
 !ONLY CRAFTING RECIPES!  
 
-![](https://github.com/iamshift/MiniExtras/blob/main/better_bark.jpg)  
+![](https://github.com/iamshift/MiniExtras/blob/main/better_bark.jpg) ![](https://github.com/iamshift/MiniExtras/blob/main/better_striped_bark.jpg)  
 
 ### Better Brick
 This feature replaces vanilla brick block recipe increasing their output.  
