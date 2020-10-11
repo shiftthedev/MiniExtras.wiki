@@ -65,7 +65,7 @@ This recipe allows you to smelt rotten flesh into leather.
 
 ![](https://github.com/iamshift/MiniExtras/blob/main/leather_from_rotten.jpg)  
 
-### Name Tag
+### Craftable Name Tag
 This recipe allows you to craft name tags.  
 
 ![](https://github.com/iamshift/MiniExtras/blob/main/name_tag.jpg)  
