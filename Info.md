@@ -85,36 +85,6 @@ This recipes allows you to convert any color of vanilla wool into string.
 
 ![](https://github.com/iamshift/MiniExtras/blob/main/string_from_wool.jpg)  
 
-### Blaze Drops Quartz
-Quartz added to Blaze loot table.  
-
-### Drowned Drops Clay
-Clay added to Drowned loot table.  
-
-### Guardian drops Lapis
-Lapis added to Guardian loot table.  
-
-### Husk Drops Sand
-Sand added to Husk loot table.  
-
-### Shulker Drops Extra Shell
-Extra Shell added to Shulker loot table.  
-
-### Tropical Fish Drops Coral
-Coral added to Tropical Fish loot table.  
-
-### Wither Skeleton Drops Soul Sand
-Soul Sand added to Wither Skeleton loot table.  
-
-### Zombie Drops Gravel
-Gravel added to Zombie loot table.  
-
-### Ender Dragon Drops Diamonds
-Diamonds added to Ender Dragon loot table.  
-
-### Ender Dragon Drops Dragon Egg
-Dragon Egg added to Ender Dragon loot table.  
-
 ### Creeper Defuser
 Custom enchantment that disables creeper ignite for a small period of time.  
 Can only be apply to weapons.  
@@ -156,3 +126,33 @@ Right-click on a mob to turn them friendly to you.
 ### Spawner Upgrade
 Right-click on a mob spawner to remove the need of a player nearby.  
 ![](https://github.com/iamshift/MiniExtras/blob/main/spawner_upgrade.jpg)  
+
+### Blaze Drops Quartz
+Quartz added to Blaze loot table.  
+
+### Drowned Drops Clay
+Clay added to Drowned loot table.  
+
+### Guardian drops Lapis
+Lapis added to Guardian loot table.  
+
+### Husk Drops Sand
+Sand added to Husk loot table.  
+
+### Shulker Drops Extra Shell
+Extra Shell added to Shulker loot table.  
+
+### Tropical Fish Drops Coral
+Coral added to Tropical Fish loot table.  
+
+### Wither Skeleton Drops Soul Sand
+Soul Sand added to Wither Skeleton loot table.  
+
+### Zombie Drops Gravel
+Gravel added to Zombie loot table.  
+
+### Ender Dragon Drops Diamonds
+Diamonds added to Ender Dragon loot table.  
+
+### Ender Dragon Drops Dragon Egg
+Dragon Egg added to Ender Dragon loot table.  
