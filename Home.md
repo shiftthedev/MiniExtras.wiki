@@ -100,6 +100,7 @@ You can color items with a dye on an anvil.
 
 ### Extra Beacon Base Size
 Changes the maximum beacon base size from 4 levels to 8.  
+Increasing the Beacon Effect range and duration.   
 
 ### Chain Top Model
 Adds an end to the face of a chain block connected to a full block.  
