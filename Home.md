@@ -113,11 +113,10 @@ Adds an end to the face of a chain block connected to a full block.
 
 ![](https://github.com/iamshift/MiniExtras/blob/main/chain_top.jpg)  
 
-### Ender Dragon Always Drops Max Experience
-Every Ender Dragon battle is like the first. 
-
 ### Potions Fix
 Allows you to keep potions effects when travelling from The End.  
+
+![](https://github.com/iamshift/MiniExtras/blob/main/potion_fix.gif)  
 
 ### Prevent Bat Spawn
 Disables all Bat spawns.  
@@ -143,29 +142,50 @@ Right-click on a mob spawner to remove the need of a player nearby.
 ### Blaze Drops Quartz
 Quartz added to Blaze loot table.  
 
+![](https://github.com/iamshift/MiniExtras/blob/main/drop_blaze.png)  
+
 ### Drowned Drops Clay
 Clay added to Drowned loot table.  
+
+![](https://github.com/iamshift/MiniExtras/blob/main/drop_drowned.png)  
 
 ### Guardian drops Lapis
 Lapis added to Guardian loot table.  
 
+![](https://github.com/iamshift/MiniExtras/blob/main/drop_guardian.png)  
+
 ### Husk Drops Sand
 Sand added to Husk loot table.  
+
+![](https://github.com/iamshift/MiniExtras/blob/main/drop_husk.png)  
 
 ### Shulker Drops Extra Shell
 Extra Shell added to Shulker loot table.  
 
+![](https://github.com/iamshift/MiniExtras/blob/main/drop_shulker.png)  
+
 ### Tropical Fish Drops Coral
 Coral added to Tropical Fish loot table.  
+
+![](https://github.com/iamshift/MiniExtras/blob/main/drop_fish.png)  
 
 ### Wither Skeleton Drops Soul Sand
 Soul Sand added to Wither Skeleton loot table.  
 
+![](https://github.com/iamshift/MiniExtras/blob/main/drop_wither.png)  
+
 ### Zombie Drops Gravel
 Gravel added to Zombie loot table.  
+
+![](https://github.com/iamshift/MiniExtras/blob/main/drop_zombie.png)  
 
 ### Ender Dragon Drops Diamonds
 Diamonds added to Ender Dragon loot table.  
 
 ### Ender Dragon Drops Dragon Egg
 Dragon Egg added to Ender Dragon loot table.  
+
+### Ender Dragon Always Drops Max Experience
+Every Ender Dragon battle is like the first.   
+
+![](https://github.com/iamshift/MiniExtras/blob/main/drop_dragon.png)  
