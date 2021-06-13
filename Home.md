@@ -88,22 +88,29 @@ This recipes allows you to convert any color of vanilla wool into string.
 ### Creeper Defuser
 Custom enchantment that disables creeper ignite for a small period of time.  
 Can only be apply to weapons.  
+
 ![](https://github.com/iamshift/MiniExtras/blob/main/creeper_defuser.jpg)  
 
 ### Silk Spawner
 Mob Spawners drop if mined with a pickaxe that have silk toutch.  
-No experience will be dropped in this case.
+No experience will be dropped in this case.  
+
+![](https://github.com/iamshift/MiniExtras/blob/main/silk_spawner.gif)  
 
 ### Item Name Coloring
 You can color items with a dye on an anvil.  
+
 ![](https://github.com/iamshift/MiniExtras/blob/main/item_name_coloring.jpg)  
 
 ### Extra Beacon Base Size
 Changes the maximum beacon base size from 4 levels to 8.  
 Increasing the Beacon Effect range and duration.   
 
+![](https://github.com/iamshift/MiniExtras/blob/main/beacon_base.png)  
+
 ### Chain Top Model
 Adds an end to the face of a chain block connected to a full block.  
+
 ![](https://github.com/iamshift/MiniExtras/blob/main/chain_top.jpg)  
 
 ### Ender Dragon Always Drops Max Experience
@@ -114,6 +121,8 @@ Allows you to keep potions effects when travelling from The End.
 
 ### Prevent Bat Spawn
 Disables all Bat spawns.  
+
+![](https://github.com/iamshift/MiniExtras/blob/main/bat_spawn.gif)  
 
 ### Water To Ice
 Converts water sources into ice when in contact with a blue ice block.  
