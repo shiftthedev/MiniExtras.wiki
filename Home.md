@@ -7,6 +7,7 @@ This feature replaces all vanilla stairs recipes increasing their output.
 !ONLY CRAFTING RECIPES!  
 
 ![](https://github.com/iamshift/MiniExtras/blob/main/better_stairs.jpg)  
+[To Top](https://github.com/iamshift/MiniExtras/wiki#welcome-to-the-miniextras-wiki)  
 
 ### Better Trapdoors
 This feature replaces all vanilla trapdoors recipes increasing their output.  
