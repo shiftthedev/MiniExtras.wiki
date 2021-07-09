@@ -156,6 +156,11 @@ Converts water sources into ice when in contact with a blue ice block.
 ![](https://github.com/iamshift/MiniExtras/blob/main/water_to_ice.gif)  
 [To Top](https://github.com/iamshift/MiniExtras/wiki#welcome-to-the-miniextras-wiki)  
 
+### Water Oxidation
+Speeds up Copper oxidation if touching water.  
+![](https://github.com/iamshift/MiniExtras/blob/main/water_oxidation.png)  
+[To Top](https://github.com/iamshift/MiniExtras/wiki#welcome-to-the-miniextras-wiki)  
+
 ### Wall Lanterns
 Adds the ability to place lanterns on walls.  
 ![](https://github.com/iamshift/MiniExtras/blob/main/wall_lantern.jpg)  
