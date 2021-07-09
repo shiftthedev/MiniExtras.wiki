@@ -22,6 +22,7 @@
 [Potions Fix](https://github.com/iamshift/MiniExtras/wiki#potions-fix)  
 [Prevent Bat Spawn](https://github.com/iamshift/MiniExtras/wiki#prevent-bat-spawn)  
 [Water To Ice](https://github.com/iamshift/MiniExtras/wiki#water-to-ice)  
+[Water Oxidation](https://github.com/iamshift/MiniExtras/wiki#water-oxidation)  
 [Wall Lanterns](https://github.com/iamshift/MiniExtras/wiki#wall-lanterns)  
 [Friendship Orb](https://github.com/iamshift/MiniExtras/wiki#friendship-orb)  
 [Spawner Upgrade](https://github.com/iamshift/MiniExtras/wiki#spawner-upgrade)  
