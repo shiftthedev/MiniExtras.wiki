@@ -15,6 +15,7 @@
 [String From Wool](https://github.com/iamshift/MiniExtras/wiki#string-from-wool)  
 [Creeper Defuser](https://github.com/iamshift/MiniExtras/wiki#creeper-defuser)  
 [Silk Spawner](https://github.com/iamshift/MiniExtras/wiki#silk-spawner)  
+[Silk Budding Amethyst](https://github.com/iamshift/MiniExtras/wiki#silk-budding-amethyst)  
 [Item Name Coloring](https://github.com/iamshift/MiniExtras/wiki#item-name-coloring)  
 [Extra Beacon Base Size](https://github.com/iamshift/MiniExtras/wiki#extra-beacon-base-size)  
 [Chain Top Model](https://github.com/iamshift/MiniExtras/wiki#chain-top-model)  
