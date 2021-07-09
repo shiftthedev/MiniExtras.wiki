@@ -114,6 +114,12 @@ No experience will be dropped in this case.
 ![](https://github.com/iamshift/MiniExtras/blob/main/silk_spawner.gif)  
 [To Top](https://github.com/iamshift/MiniExtras/wiki#welcome-to-the-miniextras-wiki)  
 
+### Silk Budding Amethyst
+Budding Amethyst drop if mined with a pickaxe that have silk toutch.  
+
+![](https://github.com/iamshift/MiniExtras/blob/main/silk_budding.gif)  
+[To Top](https://github.com/iamshift/MiniExtras/wiki#welcome-to-the-miniextras-wiki)  
+
 ### Item Name Coloring
 You can color items with a dye on an anvil.  
 
@@ -158,6 +164,7 @@ Adds the ability to place lanterns on walls.
 ### Friendship Orb
 Right-click on a mob to turn them friendly to you.  
 ![](https://github.com/iamshift/MiniExtras/blob/main/friendship_orb.jpg)  
+![](https://github.com/iamshift/MiniExtras/blob/main/friend_mob.png)  
 [To Top](https://github.com/iamshift/MiniExtras/wiki#welcome-to-the-miniextras-wiki)  
 
 ### Spawner Upgrade
