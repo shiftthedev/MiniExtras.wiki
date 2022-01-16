@@ -6,7 +6,10 @@ All features can be enabled/disabled in the config file.
 This feature replaces all vanilla stairs recipes increasing their output.  
 !ONLY CRAFTING RECIPES!  
 
+1.0.0 - 1.3.3  
 ![](https://github.com/iamshift/MiniExtras/blob/main/better_stairs.jpg)  
+1.4.0  
+![](https://github.com/iamshift/MiniExtras/blob/main/better_stairs_v2.png)  
 [To Top](https://github.com/iamshift/MiniExtras/wiki#welcome-to-the-miniextras-wiki)  
 
 ### Better Trapdoors
@@ -172,6 +175,10 @@ Adds the ability to place lanterns on walls.
 ![](https://github.com/iamshift/MiniExtras/blob/main/wall_lantern.jpg)  
 [To Top](https://github.com/iamshift/MiniExtras/wiki#welcome-to-the-miniextras-wiki)  
 
+### Wall Hanger  
+![](https://github.com/iamshift/MiniExtras/blob/main/wall_hanger.png)  
+[To Top](https://github.com/iamshift/MiniExtras/wiki#welcome-to-the-miniextras-wiki)  
+
 ### Friendship Orb
 Right-click on a mob to turn them friendly to you.  
 ![](https://github.com/iamshift/MiniExtras/blob/main/friendship_orb.jpg)  
@@ -181,6 +188,11 @@ Right-click on a mob to turn them friendly to you.
 ### Spawner Upgrade
 Right-click on a mob spawner to remove the need of a player nearby.  
 ![](https://github.com/iamshift/MiniExtras/blob/main/spawner_upgrade.jpg)  
+[To Top](https://github.com/iamshift/MiniExtras/wiki#welcome-to-the-miniextras-wiki)  
+
+### Disable burning effect
+Prevents burning effect from being render if player is fire immune.  
+![](https://github.com/iamshift/MiniExtras/blob/main/fire_res_no_render.png)  
 [To Top](https://github.com/iamshift/MiniExtras/wiki#welcome-to-the-miniextras-wiki)  
 
 ### Blaze Drops Quartz
