@@ -11,7 +11,7 @@
 [Leather From Rotten Flesh](https://github.com/iamshift/MiniExtras/wiki#leather-from-rotten-flesh)  
 [Craftable Name Tag](https://github.com/iamshift/MiniExtras/wiki#craftable-name-tag)  
 [Nether Wart From Block](https://github.com/iamshift/MiniExtras/wiki#nether-wart-from-block)  
-[Craftable Notch Apple](https://github.com/iamshift/MiniExtras/wiki#craftable-notch-apple)  
+[Craftable Enchanted Apple](https://github.com/iamshift/MiniExtras/wiki#craftable-notch-apple)  
 [String From Wool](https://github.com/iamshift/MiniExtras/wiki#string-from-wool)  
 [Creeper Defuser](https://github.com/iamshift/MiniExtras/wiki#creeper-defuser)  
 [Silk Spawner](https://github.com/iamshift/MiniExtras/wiki#silk-spawner)  
