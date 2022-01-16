@@ -88,7 +88,7 @@ This recipe allows you to convert a nether wart block into nether wart.
 ![](https://github.com/iamshift/MiniExtras/blob/main/nether_wart_from_block.jpg)  
 [To Top](https://github.com/iamshift/MiniExtras/wiki#welcome-to-the-miniextras-wiki)  
 
-### Craftable Notch Apple
+### Craftable Enchanted Apple
 This recipe allows you to craft enchanted apples.  
 
 ![](https://github.com/iamshift/MiniExtras/blob/main/notch_apple.jpg)  
