@@ -173,11 +173,13 @@ Speeds up Copper oxidation if touching water.
 
 ### Wall Lanterns
 Adds the ability to place lanterns on walls.  
+Right clicking on a placed wall lantern allows to change his Y position.  
 ![](https://github.com/iamshift/MiniExtras/blob/main/wall_lantern.jpg)  
 [To Top](https://github.com/iamshift/MiniExtras/wiki#welcome-to-the-miniextras-wiki)  
 
 ### Wall Hanger  
 Added in 1.4.0  
+Right clicking on a placed wall hanger allows to change his Y position.  
 ![](https://github.com/iamshift/MiniExtras/blob/main/wall_hanger.png)  
 [To Top](https://github.com/iamshift/MiniExtras/wiki#welcome-to-the-miniextras-wiki)  
 
