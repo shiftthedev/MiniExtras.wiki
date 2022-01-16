@@ -25,8 +25,10 @@
 [Water To Ice](https://github.com/iamshift/MiniExtras/wiki#water-to-ice)  
 [Water Oxidation](https://github.com/iamshift/MiniExtras/wiki#water-oxidation)  
 [Wall Lanterns](https://github.com/iamshift/MiniExtras/wiki#wall-lanterns)  
+[Wall Hanger](https://github.com/iamshift/MiniExtras/wiki#wall-hanger)  
 [Friendship Orb](https://github.com/iamshift/MiniExtras/wiki#friendship-orb)  
 [Spawner Upgrade](https://github.com/iamshift/MiniExtras/wiki#spawner-upgrade)  
+[Disable burning effect](https://github.com/iamshift/MiniExtras/wiki#disable-burning-effect)  
   
 [Blaze Drops Quartz](https://github.com/iamshift/MiniExtras/wiki#blaze-drops-quartz)  
 [Drowned Drops Clay](https://github.com/iamshift/MiniExtras/wiki#drowned-drops-clay)  
