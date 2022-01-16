@@ -130,6 +130,7 @@ You can color items with a dye on an anvil.
 [To Top](https://github.com/iamshift/MiniExtras/wiki#welcome-to-the-miniextras-wiki)  
 
 ### Custom Name Clearing
+Added in 1.4.0  
 You can clear item custom name with a feather on an anvil.  
 
 ![](https://github.com/iamshift/MiniExtras/blob/main/custom_name_clearing.png)  
@@ -176,6 +177,7 @@ Adds the ability to place lanterns on walls.
 [To Top](https://github.com/iamshift/MiniExtras/wiki#welcome-to-the-miniextras-wiki)  
 
 ### Wall Hanger  
+Added in 1.4.0  
 ![](https://github.com/iamshift/MiniExtras/blob/main/wall_hanger.png)  
 [To Top](https://github.com/iamshift/MiniExtras/wiki#welcome-to-the-miniextras-wiki)  
 
@@ -191,6 +193,7 @@ Right-click on a mob spawner to remove the need of a player nearby.
 [To Top](https://github.com/iamshift/MiniExtras/wiki#welcome-to-the-miniextras-wiki)  
 
 ### Disable burning effect
+Added in 1.4.0  
 Prevents burning effect from being render if player is fire immune.  
 ![](https://github.com/iamshift/MiniExtras/blob/main/fire_res_no_render.png)  
 [To Top](https://github.com/iamshift/MiniExtras/wiki#welcome-to-the-miniextras-wiki)  
