@@ -129,7 +129,7 @@ You can color items with a dye on an anvil.
 ### Custom Name Clearing
 You can clear item custom name with a feather on an anvil.  
 
-![](https://github.com/iamshift/MiniExtras/blob/main/custom_name_clearing.jpg)  
+![](https://github.com/iamshift/MiniExtras/blob/main/custom_name_clearing.png)  
 [To Top](https://github.com/iamshift/MiniExtras/wiki#welcome-to-the-miniextras-wiki)  
 
 ### Extra Beacon Base Size
