@@ -108,13 +108,14 @@ This recipes allows you to convert any color of vanilla wool into string.
 ### Wool Shoes
 Special shoes made of wool that block step and fall sounds.  
 
-![]()  
+![](https://github.com/iamshift/MiniExtras/blob/main/wool_shoes.gif)  
+![](https://github.com/iamshift/MiniExtras/blob/main/wool_shoes_coloring.png)  
 [To Top](https://github.com/iamshift/MiniExtras/wiki#welcome-to-the-miniextras-wiki)  
 
 ### Copper Tools
 Tools made with Copper Ingots. A bit better then Stone a bit worst then Iron.  
 
-![]()  
+![](https://github.com/iamshift/MiniExtras/blob/main/copper_tools.png)  
 [To Top](https://github.com/iamshift/MiniExtras/wiki#welcome-to-the-miniextras-wiki)  
 
 ### Creeper Defuser
