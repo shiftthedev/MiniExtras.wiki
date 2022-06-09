@@ -144,6 +144,16 @@ Reinforce Deepslate drop if mined with a pickaxe that have silk toutch.
 ![](https://github.com/iamshift/MiniExtras/blob/main/silk_reinforced.gif)  
 [To Top](https://github.com/iamshift/MiniExtras/wiki#welcome-to-the-miniextras-wiki)  
 
+### Easier Reinforce Deepslate
+Reinforce Deepslate is faster to mine.  
+
+[To Top](https://github.com/iamshift/MiniExtras/wiki#welcome-to-the-miniextras-wiki)  
+
+### Faster Deepslate Mining
+Make Deepslate insta-mineable with an Efficiency 5 Netherite Pickaxe while affected by Haste 2.  
+
+[To Top](https://github.com/iamshift/MiniExtras/wiki#welcome-to-the-miniextras-wiki)  
+
 ### Item Name Coloring
 You can color items with a dye on an anvil.  
 
