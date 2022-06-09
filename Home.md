@@ -36,6 +36,7 @@ Remove in 1.5.0.
 
 ### Better Coloring
 This recipes allows you use any block of the same type while changing their color.  
+Since 1.6.0 also allow for convert any Wool into another.  
 
 ![](https://github.com/iamshift/MiniExtras/blob/main/better_coloring.gif)  
 [To Top](https://github.com/iamshift/MiniExtras/wiki#welcome-to-the-miniextras-wiki)  
