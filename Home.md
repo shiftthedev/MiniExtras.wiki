@@ -105,6 +105,18 @@ This recipes allows you to convert any color of vanilla wool into string.
 ![](https://github.com/iamshift/MiniExtras/blob/main/string_from_wool.jpg)  
 [To Top](https://github.com/iamshift/MiniExtras/wiki#welcome-to-the-miniextras-wiki)  
 
+### Wool Shoes
+Special shoes made of wool that block step and fall sounds.  
+
+![]()  
+[To Top](https://github.com/iamshift/MiniExtras/wiki#welcome-to-the-miniextras-wiki)  
+
+### Copper Tools
+Tools made with Copper Ingots. A bit better then Stone a bit worst then Iron.  
+
+![]()  
+[To Top](https://github.com/iamshift/MiniExtras/wiki#welcome-to-the-miniextras-wiki)  
+
 ### Creeper Defuser
 Custom enchantment that disables creeper ignite for a small period of time.  
 Can only be apply to weapons.  
