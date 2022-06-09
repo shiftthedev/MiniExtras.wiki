@@ -138,6 +138,12 @@ Budding Amethyst drop if mined with a pickaxe that have silk toutch.
 ![](https://github.com/iamshift/MiniExtras/blob/main/silk_budding.gif)  
 [To Top](https://github.com/iamshift/MiniExtras/wiki#welcome-to-the-miniextras-wiki)  
 
+### Silk Reinforce Deepslate
+Reinforce Deepslate drop if mined with a pickaxe that have silk toutch.  
+
+![](https://github.com/iamshift/MiniExtras/blob/main/silk_reinforced.gif)  
+[To Top](https://github.com/iamshift/MiniExtras/wiki#welcome-to-the-miniextras-wiki)  
+
 ### Item Name Coloring
 You can color items with a dye on an anvil.  
 
