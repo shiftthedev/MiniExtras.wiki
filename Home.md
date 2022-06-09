@@ -28,6 +28,7 @@ This feature replaces all vanilla bark recipes increasing their output.
 
 ### Better Brick
 This feature replaces vanilla brick block recipe increasing their output.  
+Remove in 1.5.0.  
 !ONLY CRAFTING RECIPES!  
 
 ![](https://github.com/iamshift/MiniExtras/blob/main/brick.jpg)  
