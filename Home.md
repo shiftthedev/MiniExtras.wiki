@@ -174,6 +174,12 @@ Increasing the Beacon Effect range and duration.
 ![](https://github.com/iamshift/MiniExtras/blob/main/beacon_base.png)  
 [To Top](https://github.com/iamshift/MiniExtras/wiki#welcome-to-the-miniextras-wiki)  
 
+### Lamps on Beacons
+Allows Beacon beam to go through lamps and the Beacon to function.  
+
+![](https://github.com/iamshift/MiniExtras/blob/main/lamps_on_beacons.png)  
+[To Top](https://github.com/iamshift/MiniExtras/wiki#welcome-to-the-miniextras-wiki)  
+
 ### Chain Top Model
 Adds an end to the face of a chain block connected to a full block.  
 
