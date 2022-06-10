@@ -24,6 +24,7 @@
 [Item Name Coloring](https://github.com/iamshift/MiniExtras/wiki#item-name-coloring)  
 [Custom Name Clearing](https://github.com/iamshift/MiniExtras/wiki#custom-name-clearing)  
 [Extra Beacon Base Size](https://github.com/iamshift/MiniExtras/wiki#extra-beacon-base-size)  
+[Lamps on Beacons](https://github.com/iamshift/MiniExtras/wiki#lamps-on-beacons)  
 [Chain Top Model](https://github.com/iamshift/MiniExtras/wiki#chain-top-model)  
 [Potions Fix](https://github.com/iamshift/MiniExtras/wiki#potions-fix)  
 [Prevent Bat Spawn](https://github.com/iamshift/MiniExtras/wiki#prevent-bat-spawn)  
