@@ -237,6 +237,14 @@ Prevents burning effect from being render if player is fire immune.
 ![](https://github.com/iamshift/MiniExtras/blob/main/fire_res_no_render.png)  
 [To Top](https://github.com/iamshift/MiniExtras/wiki#welcome-to-the-miniextras-wiki)  
 
+### Waterfall effect
+Added in 1.7.0  
+A client-side waterfall effect.
+It happens when non-source falling water touches non-falling source.  
+![](https://raw.githubusercontent.com/iamshift/MiniExtras/main/waterfall.png)  
+[To Top](https://github.com/iamshift/MiniExtras/wiki#welcome-to-the-miniextras-wiki)  
+
+  
 ### Blaze Drops Quartz
 Quartz added to Blaze loot table.  
 
