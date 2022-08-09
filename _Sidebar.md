@@ -35,6 +35,7 @@
 [Friendship Orb](https://github.com/iamshift/MiniExtras/wiki#friendship-orb)  
 [Spawner Upgrade](https://github.com/iamshift/MiniExtras/wiki#spawner-upgrade)  
 [Disable burning effect](https://github.com/iamshift/MiniExtras/wiki#disable-burning-effect)  
+[Waterfall effect](https://github.com/iamshift/MiniExtras/wiki#waterfall-effect)  
   
 [Blaze Drops Quartz](https://github.com/iamshift/MiniExtras/wiki#blaze-drops-quartz)  
 [Drowned Drops Clay](https://github.com/iamshift/MiniExtras/wiki#drowned-drops-clay)  
